@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUMIÈRE - Premium Skincare</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body style="margin: 0; padding: 0; font-family: 'Inter', sans-serif; background: #fafafa; color: #2d2d2d;">
+    
+    <!-- Navbar -->
+    <nav style="position: fixed; top: 0; left: 0; right: 0; z-index: 1000; background: rgba(250, 250, 250, 0.8); backdrop-filter: blur(20px); border-bottom: 1px solid rgba(0, 0, 0, 0.05);">
+        <div style="max-width: 1400px; margin: 0 auto; padding: 20px 40px; display: flex; justify-content: space-between; align-items: center;">
+            <div style="font-family: 'Playfair Display', serif; font-size: 24px; font-weight: 600; color: #2d2d2d; letter-spacing: 2px;">LUMIÈRE</div>
+            <ul style="list-style: none; display: flex; gap: 40px; margin: 0; padding: 0; align-items: center;">
+                <li><a href="#products" style="text-decoration: none; color: #6d6d6d; font-size: 14px; font-weight: 500; letter-spacing: 0.5px; transition: color 0.3s;" onmouseover="this.style.color='#2d2d2d'" onmouseout="this.style.color='#6d6d6d'">Products</a></li>
+                <li><a href="#about" style="text-decoration: none; color: #6d6d6d; font-size: 14px; font-weight: 500; letter-spacing: 0.5px; transition: color 0.3s;" onmouseover="this.style.color='#2d2d2d'" onmouseout="this.style.color='#6d6d6d'">About</a></li>
+                <li><a href="#testimonials" style="text-decoration: none; color: #6d6d6d; font-size: 14px; font-weight: 500; letter-spacing: 0.5px; transition: color 0.3s;" onmouseover="this.style.color='#2d2d2d'" onmouseout="this.style.color='#6d6d6d'">Reviews</a></li>
+                <li><button style="background: #2d2d2d; color: #fafafa; border: none; padding: 12px 28px; font-size: 13px; font-weight: 500; letter-spacing: 1px; cursor: pointer; transition: all 0.3s; font-family: 'Inter', sans-serif;" onmouseover="this.style.background='#1a1a1a'; this.style.transform='translateY(-2px)'" onmouseout="this.style.background='#2d2d2d'; this.style.transform='translateY(0)'">SHOP NOW</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section style="min-height: 100vh; display: flex; align-items: center; padding: 120px 40px 80px; background: linear-gradient(135deg, #fafafa 0%, #f5f0f0 100%); position: relative; overflow: hidden;">
+        <div style="position: absolute; width: 600px; height: 600px; background: radial-gradient(circle, rgba(232, 217, 217, 0.3), transparent); border-radius: 50%; top: -200px; right: -200px; animation: floatSlow 20s ease-in-out infinite;"></div>
+        <div style="position: absolute; width: 400px; height: 400px; background: radial-gradient(circle, rgba(217, 207, 207, 0.2), transparent); border-radius: 50%; bottom: -100px; left: -100px; animation: floatSlow 15s ease-in-out infinite reverse;"></div>
+        
+        <div style="max-width: 1400px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; position: relative;">
+            <div style="animation: fadeInUp 1s ease;">
+                <div style="display: inline-block; padding: 8px 20px; background: rgba(45, 45, 45, 0.05); margin-bottom: 24px; font-size: 11px; letter-spacing: 2px; font-weight: 600; color: #6d6d6d;">NEW COLLECTION 2024</div>
+                <h1 style="font-family: 'Playfair Display', serif; font-size: 72px; font-weight: 600; color: #2d2d2d; margin: 0 0 24px 0; line-height: 1.1; letter-spacing: -2px;">Radiant Skin, Naturally</h1>
+                <p style="font-size: 17px; color: #6d6d6d; margin: 0 0 40px 0; line-height: 1.8; max-width: 500px; font-weight: 400;">Experience the power of nature with our science-backed skincare formulations designed for modern beauty.</p>
+                <div style="display: flex; gap: 16px; align-items: center;">
+                    <button style="background: #2d2d2d; color: #fafafa; border: none; padding: 18px 40px; font-size: 14px; font-weight: 500; letter-spacing: 1px; cursor: pointer; transition: all 0.3s; font-family: 'Inter', sans-serif;" onmouseover="this.style.background='#1a1a1a'; this.style.transform='translateY(-3px)'; this.style.boxShadow='0 10px 30px rgba(0,0,0,0.15)'" onmouseout="this.style.background='#2d2d2d'; this.style.transform='translateY(0)'; this.style.boxShadow='none'">EXPLORE COLLECTION</button>
+                    <button style="background: transparent; color: #2d2d2d; border: 1px solid #d0d0d0; padding: 18px 40px; font-size: 14px; font-weight: 500; letter-spacing: 1px; cursor: pointer; transition: all 0.3s; font-family: 'Inter', sans-serif;" onmouseover="this.style.borderColor='#2d2d2d'; this.style.background='#2d2d2d'; this.style.color='#fafafa'" onmouseout="this.style.borderColor='#d0d0d0'; this.style.background='transparent'; this.style.color='#2d2d2d'">LEARN MORE</button>
+                </div>
+            </div>
+            <div style="position: relative; animation: fadeInRight 1.2s ease;">
+                <div style="position: relative; padding: 40px; background: white; border-radius: 300px; box-shadow: 0 40px 100px rgba(0, 0, 0, 0.08);">
+                    <div style="width: 100%; height: 600px; background: linear-gradient(135deg, #e8d9d9 0%, #d9cfcf 100%); border-radius: 250px; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden;">
+                        <div style="font-size: 120px; animation: pulse 3s ease-in-out infinite;">✨</div>
+                        <div style="position: absolute; width: 200px; height: 200px; background: rgba(255, 255, 255, 0.3); border-radius: 50%; top: 50px; left: 50px; animation: float 6s ease-in-out infinite;"></div>
+                        <div style="position: absolute; width: 150px; height: 150px; background: rgba(255, 255, 255, 0.2); border-radius: 50%; bottom: 80px; right: 60px; animation: float 8s ease-in-out infinite reverse;"></div>
+                    </div>
+                </div>
+                <div style="position: absolute; top: 100px; left: -40px; background: white; padding: 24px 28px; border-radius: 16px; box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1); animation: fadeIn 1.5s ease;">
+                    <div style="font-size: 11px; font-weight: 600; color: #6d6d6d; letter-spacing: 1px; margin-bottom: 4px;">CUSTOMER RATING</div>
+                    <div style="display: flex; align-items: center; gap: 8px;">
+                        <span style="font-size: 28px; font-weight: 700; color: #2d2d2d;">4.9</span>
+                        <span style="color: #ffd700; font-size: 16px;">★★★★★</span>
+                    </div>
+                </div>
+                <div style="position: absolute; bottom: 120px; right: -30px; background: white; padding: 20px 24px; border-radius: 16px; box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1); animation: fadeIn 1.8s ease;">
+                    <div style="font-size: 11px; font-weight: 600; color: #6d6d6d; letter-spacing: 1px; margin-bottom: 4px;">TRUSTED BY</div>
+                    <div style="font-size: 24px; font-weight: 700; color: #2d2d2d;">50K+</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section style="padding: 80px 40px; background: white;">
+        <div style="max-width: 1400px; margin: 0 auto; display: grid; grid-template-columns: repeat(4, 1fr); gap: 60px; text-align: center;">
+            <div style="animation: fadeInUp 1s ease 0.1s backwards;">
+                <div style="font-size: 48px; font-weight: 700; color: #2d2d2d; margin-bottom: 8px; font-family: 'Playfair Display', serif;">98%</div>
+                <div style="font-size: 13px; color: #6d6d6d; letter-spacing: 1px; font-weight: 500;">Natural Ingredients</div>
+            </div>
+            <div style="animation: fadeInUp 1s ease 0.2s backwards;">
+                <div style="font-size: 48px; font-weight: 700; color: #2d2d2d; margin-bottom: 8px; font-family: 'Playfair Display', serif;">50K+</div>
+                <div style="font-size: 13px; color: #6d6d6d; letter-spacing: 1px; font-weight: 500;">Happy Customers</div>
+            </div>
+            <div style="animation: fadeInUp 1s ease 0.3s backwards;">
+                <div style="font-size: 48px; font-weight: 700; color: #2d2d2d; margin-bottom: 8px; font-family: 'Playfair Display', serif;">15+</div>
+                <div style="font-size: 13px; color: #6d6d6d; letter-spacing: 1px; font-weight: 500;">Premium Products</div>
+            </div>
+            <div style="animation: fadeInUp 1s ease 0.4s backwards;">
+                <div style="font-size: 48px; font-weight: 700; color: #2d2d2d; margin-bottom: 8px; font-family: 'Playfair Display', serif;">4.9★</div>
+                <div style="font-size: 13px; color: #6d6d6d; letter-spacing: 1px; font-weight: 500;">Average Rating</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" style="padding: 120px 40px; background: #fafafa;">
+        <div style="max-width: 1400px; margin: 0 auto;">
+            <div style="text-align: center; margin-bottom: 80px;">
+                <div style="display: inline-block; padding: 8px 20px; background: rgba(45, 45, 45, 0.05); margin-bottom: 16px; font-size: 11px; letter-spacing: 2px; font-weight: 600; color: #6d6d6d;">OUR COLLECTION</div>
+                <h2 style="font-family: 'Playfair Display', serif; font-size: 56px; font-weight: 600; color: #2d2d2d; margin: 0; letter-spacing: -1px;">Featured Products</h2>
+            </div>
+            
+            <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px;">
+                <!-- Product 1 -->
+                <div style="background: white; border-radius: 0; overflow: hidden; transition: all 0.4s; cursor: pointer; animation: fadeInUp 1s ease 0.1s backwards;" onmouseover="this.style.transform='translateY(-12px)'; this.style.boxShadow='0 30px 80px rgba(0, 0, 0, 0.12)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none'">
+                    <div style="height: 400px; background: linear-gradient(135deg, #e8d9d9, #f5f0f0); display: flex; align-items: center; justify-content: center; font-size: 80px; position: relative; overflow: hidden;">
+                        💧
+                        <div style="position: absolute; bottom: 20px; right: 20px; background: white; padding: 12px 20px; font-size: 12px; font-weight: 600; letter-spacing: 1px; color: #2d2d2d;">NEW</div>
+                    </div>
+                    <div style="padding: 32px;">
+                        <div style="font-size: 11px; color: #9d9d9d; letter-spacing: 1px; margin-bottom: 8px; font-weight: 500;">HYDRATION</div>
+                        <h3 style="font-size: 22px; font-weight: 600; color: #2d2d2d; margin: 0 0 12px 0;">Hyaluronic Serum</h3>
+                        <p style="color: #6d6d6d; font-size: 14px; line-height: 1.6; margin: 0 0 20px 0;">Deep hydration with triple molecular weight hyaluronic acid</p>
+                        <div style="display: flex; justify-content: space-between; align-items: center;">
+                            <span style="font-size: 24px; font-weight: 600; color: #2d2d2d;">Rp 425K</span>
+                            <button style="background: transparent; border: 1px solid #d0d0d0; color: #2d2d2d; padding: 10px 24px; font-size: 12px; font-weight: 500; letter-spacing: 1px; cursor: pointer; transition: all 0.3s; font-family: 'Inter', sans-serif;" onmouseover="this.style.background='#2d2d2d'; this.style.color='white'; this.style.borderColor='#2d2d2d'" onmouseout="this.style.background='transparent'; this.style.color='#2d2d2d'; this.style.borderColor='#d0d0d0'">ADD TO CART</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div style="background: white; border-radius: 0; overflow: hidden; transition: all 0.4s; cursor: pointer; animation: fadeInUp 1s ease 0.2s backwards;" onmouseover="this.style.transform='translateY(-12px)'; this.style.boxShadow='0 30px 80px rgba(0, 0, 0, 0.12)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none'">
+                    <div style="height: 400px; background: linear-gradient(135deg, #d9cfcf, #e8d9d9); display: flex; align-items: center; justify-content: center; font-size: 80px; position: relative; overflow: hidden;">
+                        ✨
+                        <div style="position: absolute; bottom: 20px; right: 20px; background: white; padding: 12px 20px; font-size: 12px; font-weight: 600; letter-spacing: 1px; color: #2d2d2d;">POPULAR</div>
+                    </div>
+                    <div style="padding: 32px;">
+                        <div style="font-size: 11px; color: #9d9d9d; letter-spacing: 1px; margin-bottom: 8px; font-weight: 500;">BRIGHTENING</div>
+                        <h3 style="font-size: 22px; font-weight: 600; color: #2d2d2d; margin: 0 0 12px 0;">Vitamin C Complex</h3>
+                        <p style="color: #6d6d6d; font-size: 14px; line-height: 1.6; margin: 0 0 20px 0;">Advanced formula for radiant, even-toned complexion</p>
+                        <div style="display: flex; justify-content: space-between; align-items: center;">
+                            <span style="font-size: 24px; font-weight: 600; color: #2d2d2d;">Rp 485K</span>
+                            <button style="background: transparent; border: 1px solid #d0d0d0; color: #2d2d2d; padding: 10px 24px; font-size: 12px; font-weight: 500; letter-spacing: 1px; cursor: pointer; transition: all 0.3s; font-family: 'Inter', sans-serif;" onmouseover="this.style.background='#2d2d2d'; this.style.color='white'; this.style.borderColor='#2d2d2d'" onmouseout="this.style.background='transparent'; this.style.color='#2d2d2d'; this.style.borderColor='#d0d0d0'">ADD TO CART</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div style="background: white; border-radius: 0; overflow: hidden; transition: all 0.4s; cursor: pointer; animation: fadeInUp 1s ease 0.3s backwards;" onmouseover="this.style.transform='translateY(-12px)'; this.style.boxShadow='0 30px 80px rgba(0, 0, 0, 0.12)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none'">
+                    <div style="height: 400px; background: linear-gradient(135deg, #f5f0f0, #e8d9d9); display: flex; align-items: center; justify-content: center; font-size: 80px;">🌿</div>
+                    <div style="padding: 32px;">
+                        <div style="font-size: 11px; color: #9d9d9d; letter-spacing: 1px; margin-bottom: 8px; font-weight: 500;">PROTECTION</div>
+                        <h3 style="font-size: 22px; font-weight: 600; color: #2d2d2d; margin: 0 0 12px 0;">Antioxidant Cream</h3>
+                        <p style="color: #6d6d6d; font-size: 14px; line-height: 1.6; margin: 0 0 20px 0;">Rich moisturizer with botanical antioxidants</p>
+                        <div style="display: flex; justify-content: space-between; align-items: center;">
+                            <span style="font-size: 24px; font-weight: 600; color: #2d2d2d;">Rp 395K</span>
+                            <button style="background: transparent; border: 1px solid #d0d0d0; color: #2d2d2d; padding: 10px 24px; font-size: 12px; font-weight: 500; letter-spacing: 1px; cursor: pointer; transition: all 0.3s; font-family: 'Inter', sans-serif;" onmouseover="this.style.background='#2d2d2d'; this.style.color='white'; this.style.borderColor='#2d2d2d'" onmouseout="this.style.background='transparent'; this.style.color='#2d2d2d'; this.style.borderColor='#d0d0d0'">ADD TO CART</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" style="padding: 120px 40px; background: white;">
+        <div style="max-width: 1400px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 100px; align-items: center;">
+            <div style="animation: fadeInLeft 1s ease;">
+                <div style="height: 600px; background: linear-gradient(135deg, #e8d9d9, #d9cfcf); border-radius: 0; position: relative; overflow: hidden;">
+                    <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); font-size: 180px; opacity: 0.3;">🌸</div>
+                </div>
+            </div>
+            <div style="animation: fadeInRight 1s ease;">
+                <div style="display: inline-block; padding: 8px 20px; background: rgba(45, 45, 45, 0.05); margin-bottom: 16px; font-size: 11px; letter-spacing: 2px; font-weight: 600; color: #6d6d6d;">OUR PHILOSOPHY</div>
+                <h2 style="font-family: 'Playfair Display', serif; font-size: 48px; font-weight: 600; color: #2d2d2d; margin: 0 0 24px 0; letter-spacing: -1px; line-height: 1.2;">Science Meets Nature</h2>
+                <p style="color: #6d6d6d; font-size: 16px; line-height: 1.8; margin: 0 0 20px 0;">We believe in the power of nature enhanced by scientific innovation. Each product is carefully crafted using premium botanical ingredients and cutting-edge formulations.</p>
+                <p style="color: #6d6d6d; font-size: 16px; line-height: 1.8; margin: 0 0 32px 0;">Our commitment to clean beauty means no harmful chemicals, only pure, effective ingredients that deliver real results.</p>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px;">
+                    <div>
+                        <div style="font-size: 32px; font-weight: 700; color: #2d2d2d; margin-bottom: 4px;">100%</div>
+                        <div style="font-size: 13px; color: #6d6d6d;">Cruelty Free</div>
+                    </div>
+                    <div>
+                        <div style="font-size: 32px; font-weight: 700; color: #2d2d2d; margin-bottom: 4px;">98%</div>
+                        <div style="font-size: 13px; color: #6d6d6d;">Natural Origin</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" style="padding: 120px 40px; background: #fafafa;">
+        <div style="max-width: 1400px; margin: 0 auto;">
+            <div style="text-align: center; margin-bottom: 80px;">
+                <div style="display: inline-block; padding: 8px 20px; background: rgba(45, 45, 45, 0.05); margin-bottom: 16px; font-size: 11px; letter-spacing: 2px; font-weight: 600; color: #6d6d6d;">TESTIMONIALS</div>
+                <h2 style="font-family: 'Playfair Display', serif; font-size: 56px; font-weight: 600; color: #2d2d2d; margin: 0; letter-spacing: -1px;">What Our Customers Say</h2>
+            </div>
+            
+            <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px;">
+                <div style="background: white; padding: 40px; border-left: 3px solid #2d2d2d; transition: all 0.3s; animation: fadeInUp 1s ease 0.1s backwards;" onmouseover="this.style.transform='translateY(-8px)'; this.style.boxShadow='0 20px 60px rgba(0,0,0,0.08)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none'">
+                    <div style="color: #ffd700; font-size: 18px; margin-bottom: 16px;">★★★★★</div>
+                    <p style="color: #2d2d2d; font-size: 15px; line-height: 1.7; margin: 0 0 24px 0;">"Absolutely love the Vitamin C serum. My skin has never looked better. The results are visible within just two weeks."</p>
+                    <div>
+                        <div style="font-weight: 600; color: #2d2d2d; margin-bottom: 4px;">Amanda Chen</div>
+                        <div style="font-size: 12px; color: #9d9d9d; letter-spacing: 0.5px;">Verified Customer</div>
+                    </div>
+                </div>
+
+                <div style="background: white; padding: 40px; border-left: 3px solid #2d2d2d; transition: all 0.3s; animation: fadeInUp 1s ease 0.2s backwards;" onmouseover="this.style.transform='translateY(-8px)'; this.style.boxShadow='0 20px 60px rgba(0,0,0,0.08)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none'">
+                    <div style="color: #ffd700; font-size: 18px; margin-bottom: 16px;">★★★★★</div>
+                    <p style="color: #2d2d2d; font-size: 15px; line-height: 1.7; margin: 0 0 24px 0;">"Premium quality products with elegant packaging. The hyaluronic serum is a game-changer for my dry skin."</p>
+                    <div>
+                        <div style="font-weight: 600; color: #2d2d2d; margin-bottom: 4px;">Sarah Johnson</div>
+                        <div style="font-size: 12px; color: #9d9d9d; letter-spacing: 0.5px;">Verified Customer</div>
+                    </div>
+                </div>
+
+                <div style="background: white; padding: 40px; border-left: 3px solid #2d2d2d; transition: all 0.3s; animation: fadeInUp 1s ease 0.3s backwards;" onmouseover="this.style.transform='translateY(-8px)'; this.style.boxShadow='0 20px 60px rgba(0,0,0,0.08)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none'">
+                    <div style="color: #ffd700; font-size: 18px; margin-bottom: 16px;">★★★★★</div>
+                    <p style="color: #2d2d2d; font-size: 15px; line-height: 1.7; margin: 0 0 24px 0;">"Finally found a skincare brand that delivers on its promises. Natural ingredients that actually work."</p>
+                    <div>
+                        <div style="font-weight: 600; color: #2d2d2d; margin-bottom: 4px;">Diana Patel</div>
+                        <div style="font-size: 12px; color: #9d9d9d; letter-spacing: 0.5px;">Verified Customer</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section style="padding: 120px 40px; background: #2d2d2d; text-align: center; position: relative; overflow: hidden;">
+        <div style="position: absolute; width: 500px; height: 500px; background: radial-gradient(circle, rgba(255, 255, 255, 0.05), transparent); border-radius: 50%; top: -200px; left: -100px;"></div>
+        <div style="position: absolute; width: 400px; height: 400px; background: radial-gradient(circle, rgba(255, 255, 255, 0.03), transparent); border-radius: 50%; bottom: -150px; right: -100px;"></div>
+        <div style="max-width: 800px; margin: 0 auto; position: relative; z-index: 1;">
+            <div style="display: inline-block; padding: 8px 20px; background: rgba(255, 255, 255, 0.1); margin-bottom: 24px; font-size: 11px; letter-spacing: 2px; font-weight: 600; color: rgba(255, 255, 255, 0.7);">SPECIAL OFFER</div>
+            <h2 style="font-family: 'Playfair Display', serif; font-size: 56px; font-weight: 600; color: white;
